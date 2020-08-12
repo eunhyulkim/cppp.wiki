@@ -1,0 +1,2 @@
+# 1.1.0
+**[2020-08-12]** The major change in 1.1.0 is in the Strong_getter option (-g, -getter). **Underbar style** are no longer supported as member variables of the class. Instead, it supports the **m_ prefix style.** It also supports the snake case, not the camel case, for the getter function. This is because using the m_ prefix for the member variable or getter function and using the snake case is the code guideline of c++. You may feel awkward at first, but you will find it more useful as a result.
