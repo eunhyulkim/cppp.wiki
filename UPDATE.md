@@ -1,3 +1,15 @@
+# 1.2.1
+**[2020-08-14]**  
+* Both base class and derived class need to maintain polymorphism for <dynamic cast> type conversion. When the inheritance command was used, the header of the derived class was changed to inherit the **virtual keyword** of the virtual function together.
+
+# 1.2.0
+**[2020-08-13]**  
+* There is no risk of data loss now. We made a big update. **Added reset command.** Data is automatically archived and can be restored.
+* Enter `c+++ -reset(or -r) status` to view the backup status. "c+++ -reset(or -r) cheerypick [commit id]" allows you to restore only the files associated with that commit.
+* `c+++ -reset(or -r) hard [commit id]` reverses all work done from the present point of time to the corresponding commit. In addition, note the following points:
+* The start command is not archived, so the file you created does not delete.
+* You do not need to enter the commit id in its entirety. You can enter only the unique parts.
+
 # 1.1.2
 **[2020-08-13]**  
 * The **constructor** and the **copy constructor** have become smarter. In the process of creating an initialization list of the constructors, the parameters used to call the constructor of the base class were modified to avoid initialization.  
